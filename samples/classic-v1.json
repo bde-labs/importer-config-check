@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "has-headers": true,
+  "date-format": "d/m/Y",
+  "column-roles": ["date_transaction", "description", "amount"],
+  "apply-rules": true
+}

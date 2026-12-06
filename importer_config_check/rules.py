@@ -1,0 +1,15 @@
+MAX_BYTES = 1000000
+USAGE = "error: expected [--json] CONFIG.json..."
+ID_ORDER = ("version", "roles", "values", "secrets")
+VERSIONS = (1, 2, 3)
+CLASSIC_KEYS = ("has-headers", "date-format", "column-roles", "apply-rules")
+DELIMITER_WORDS = ("comma", "semicolon", "tab")
+DELIMITER_SYMBOLS = (",", ";", chr(9))
+DUPLICATE_METHODS = ("none", "classic", "cell")
+FILE_FLOWS = ("file", "csv")
+DATE_MIN = 1
+DATE_MAX = 25
+SECRET_KEYS = ("access_token", "lunch_flow_api_key", "enable_banking_auth_id")
+SECRET_LISTS = ("enable_banking_sessions", "nordigen_requisitions")
+SECRET_WORDS = ("token", "secret", "password")
+SEVERITIES = ("error", "warning", "info")

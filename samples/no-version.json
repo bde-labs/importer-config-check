@@ -1,0 +1,6 @@
+{
+  "flow": "file",
+  "delimiter": ";",
+  "roles": ["description", "amount"],
+  "ignore_duplicate_transactions": false
+}
