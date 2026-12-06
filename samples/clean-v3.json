@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "flow": "file",
+  "headers": true,
+  "delimiter": "semicolon",
+  "date": "d/m/Y",
+  "default_account": 1,
+  "roles": ["date_transaction", "description", "amount", "account-iban", "_ignore"],
+  "do_mapping": {"0": false, "1": false, "2": false, "3": true},
+  "mapping": {"3": {"NL00EXMP0000000001": 1}},
+  "duplicate_detection_method": "classic",
+  "ignore_duplicate_transactions": true,
+  "unique_column_index": 0,
+  "unique_column_type": "",
+  "access_token": "",
+  "enable_banking_sessions": []
+}

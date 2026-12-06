@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "flow": "csv",
+  "has-headers": true,
+  "delimiter": "pipe",
+  "date": "",
+  "roles": ["date_transaction", "subscription-id", "amount", "price", 7],
+  "do_mapping": {"1": true, "9": true, "left": true},
+  "mapping": {"x": {}},
+  "duplicate_detection_method": "cell",
+  "unique_column_type": "",
+  "specifics": [],
+  "access_token": "PLACEHOLDER-NOT-A-TOKEN",
+  "provider": {"client_secret": "PLACEHOLDER-NOT-A-SECRET", "label": "demo"},
+  "nordigen_requisitions": ["REQ-1", "REQ-2"]
+}
